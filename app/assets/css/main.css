@@ -1,0 +1,48 @@
+:root {
+  /* ===== BRAND / ACCENT COLOR ===== */
+  --base-color: hsl(26 100% 50%);
+
+  /* Light */
+  --base-light-color: hsl(from var(--base-color) h s calc(l + 42));
+  --base-light-hover-color: hsl(from var(--base-color) h s calc(l + 38));
+  --base-light-active-color: hsl(from var(--base-color) h s calc(l + 32));
+
+  /* Default Hover / Active */
+  --base-hover-color: hsl(from var(--base-color) h s calc(l - 6));
+  --base-active-color: hsl(from var(--base-color) h s calc(l - 12));
+
+  /* Dark */
+  --base-dark-color: hsl(from var(--base-color) h s calc(l - 18));
+  --base-dark-hover-color: hsl(from var(--base-color) h s calc(l - 24));
+  --base-dark-active-color: hsl(from var(--base-color) h s calc(l - 30));
+
+  /* Extra Dark */
+  --base-darker-color: hsl(from var(--base-color) h s calc(l - 38));
+
+  /* ===== TEXT SYSTEM ===== */
+  --white-color: hsl(0, 0%, 100%);
+  --black-color: hsl(0 0% 0%);
+
+  /* ===== GRAY COLOR ===== */
+  --gray-color: hsl(0 0% 97%);
+  --gray-hover-color: hsl(from var(--gray-color) h s calc(l - 10));
+  --gray-active-color: hsl(from var(--gray-color) h s calc(l - 19));
+
+  /* Dark */
+  --gray-dark-color: hsl(from var(--gray-color) h s calc(l - 24));
+  --gray-dark-hover-color: hsl(from var(--gray-color) h s calc(l - 39));
+  --gray-dark-active-color: hsl(from var(--gray-color) h s calc(l - 53));
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Gill Sans MT', sans-serif;
+}
+
+body {
+  background: black;
+  color: white;
+}
